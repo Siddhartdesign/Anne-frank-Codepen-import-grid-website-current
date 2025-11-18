@@ -1,0 +1,56 @@
+body {
+  font-family: 'Georgia', serif;
+  background: #f4f3ef;
+  padding: 2rem;
+  color: #333;
+}
+
+.calendar {
+  display: grid;
+  gap: 2rem;
+}
+
+.month {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 40px);
+  gap: 6px;
+  margin-top: 1rem;
+}
+
+.day {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.day.entry {
+  background: #f9d76c;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.day.entry:hover {
+  background: #f1c232;
+  transform: scale(1.1);
+}
+#note-box {
+  margin-top: 1rem;
+  background: #fff8d9;
+  border-left: 4px solid #f1c232;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  display: none;
+}
